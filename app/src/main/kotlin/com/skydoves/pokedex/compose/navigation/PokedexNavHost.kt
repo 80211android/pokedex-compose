@@ -16,6 +16,7 @@
 
 package com.skydoves.pokedex.compose.navigation
 
+import android.util.Log
 import androidx.compose.animation.ExperimentalSharedTransitionApi
 import androidx.compose.animation.SharedTransitionLayout
 import androidx.compose.runtime.Composable
@@ -35,6 +36,7 @@ import com.skydoves.pokedex.compose.core.navigation.PokedexScreen
 import com.skydoves.pokedex.compose.feature.details.PokedexDetails
 import com.skydoves.pokedex.compose.feature.home.PokedexHome
 import com.skydoves.pokedex.compose.feature.settings.PokedexSettings
+import com.skydoves.pokedex.compose.ui.ScaffoldExample
 
 @OptIn(ExperimentalSharedTransitionApi::class)
 @Composable
@@ -54,6 +56,13 @@ fun PokedexNavHost() {
         sceneStrategy = dialogStrategy,
         entryDecorators = listOf(rememberSaveableStateHolderNavEntryDecorator()),
         entryProvider = entryProvider<NavKey> {
+
+          entry<PokedexScreen.ScaffoldExample> {
+            ScaffoldExample({
+              Log.d("Mainxy", "Scaffold clicked")
+            })
+          }
+
           entry<PokedexScreen.Home> {
             PokedexHome(
               sharedTransitionScope = this@SharedTransitionLayout,
