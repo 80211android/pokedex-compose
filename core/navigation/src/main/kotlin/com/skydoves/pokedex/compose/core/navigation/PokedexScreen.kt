@@ -21,6 +21,11 @@ import com.skydoves.pokedex.compose.core.model.Pokemon
 import kotlinx.serialization.Serializable
 
 sealed interface PokedexScreen : NavKey {
+
+
+  @Serializable
+  data object ScaffoldExample: PokedexScreen
+
   @Serializable
   data object Home : PokedexScreen
 
