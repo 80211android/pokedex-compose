@@ -89,7 +89,7 @@ fun ScaffoldExample(onClick: () -> Unit) {
 //            }
 
       val myContext = LocalContext.current
-      myFloatingButton({
+      MyFloatingButton({
         presses++
         Toast.makeText(myContext, " Presesses:  $presses", Toast.LENGTH_SHORT).show()
       })
@@ -141,7 +141,7 @@ fun MySnackbar() {
 
 
 @Composable
-fun myFloatingButton(action: () -> Unit) {
+fun MyFloatingButton(action: () -> Unit) {
   FloatingActionButton(onClick = action ) {
 //        Icon(Icons.Default.Add, contentDescription = "Add")
 //        Icon(Icons.Default.Add, contentDescription = "Add")
