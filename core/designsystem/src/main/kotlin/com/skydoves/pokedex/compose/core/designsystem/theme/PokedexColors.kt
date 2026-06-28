@@ -142,3 +142,12 @@ public data class PokedexColors(
     )
   }
 }
+
+val Pink = Color(0xFFB50F53)
+val Gray = Color(0xFFCBCBCB)
+val LightGray = Color(0xFFF7F7F7)
+val DarkGray = Color(0xFFACACAC)
+val Transparent = Color(0x00FFFFFF)
+val White = Color(0xFFFFFFFF)
+
+val Orange = Color(0xFFFF9800)
